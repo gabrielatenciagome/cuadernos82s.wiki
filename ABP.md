@@ -1,3 +1,6 @@
-cuaderno de Gabriel Atencia
+#FASE 1:
+MI EQUIPO DE TRABAJO:
+GABRIEL ATENCIA 
+JUAN MANCO
+JERONIMO TORRES  
 
-regresar al sitio de JUANPEREZU.COM  
