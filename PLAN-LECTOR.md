@@ -1,0 +1,2 @@
+Olimpia se había dirigido al santuario de Dodona por una extraña inspiración, por un presagio que la había visitado en sueños
+mientras dormía al lado de su marido, Filipo, rey de los macedonios, ahíto de vino y de la comida   
