@@ -1,1 +1,8 @@
-materiales definición:cobre,piedra, madera etc
+materiales definición:Atraves de la historia  la humanidad a evolucionado mucho ya por el dominio de los materiales y esto se refiere al manejo de todos los materiales creados por el hombre ya que por su mutua inteligencia a llegado a materiales químicos. Los materiales se han vuelto tan importantes para la vida como para la evolución tecnificación   que el uso de la piedra. A lo largo de la historia se han ido empleando distintos materiales en su construcción, evolucionando estos hasta la utilización actualmente de materiales compuestos formados por libras de materiales muy resistentes. madera, piedra, hierro, hormigón, ladrillo, y aluminio han sido los materiales utilizados con mas frecuencia en la construcción de todo tipo de estructuras. actualmente se prueban nuevos materiales para construir puentes con mayor(resistencia especifica) que el acero. Son los denominados materiales compuestos formados por fibras unidas con una Madriz de resina y que se vienen utilizando desde hace años en diversos tipos de industrias (aeroespacial, aeronáutica, automóvil, etc.)  
+
+
+EDAD DE PIEDRA: La edad de piedra se refiere a un tiempo en el pasado lejano. Comenzó hace unos 3 millones de años y duro hasta hace unos 40.000 años. Se llama así por que durante ese tiempo nuestros antepasados lejanos fabricaron sus herramientas con piedras.
+
+EDAD DE HIERRO: La edad del hierro (750-100 a.c ) se configura como el ultimo periodo de la prehistoria a partir del sistema de las tres edades (piedra, bronce, y hierro) de Thomsen (1836) Se define por su tecnología mas relevante los objetos elaborados en hierro.
+
+EDAD DE BRONCE: La edad de bronce es el periodo de la  historia en el que se desarrollo la metalurgia de este metal, resultado de la aleación de cobre con estallo   
