@@ -1,0 +1,1 @@
+materiales definición:cobre,piedra, madera etc
